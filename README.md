@@ -11,10 +11,17 @@
 Transform spatial objects through an immutable, constructor-injected Strategy API.
 Requires PHP 8.4 or newer and `longitude-one/spatial-types`.
 
+## Version support
+
+The first stable 1.x release is planned.
+The roadmap targets active support through 31 December 2027 and security fixes through 31 December 2028.
+The next major, 2.x, is forecast for 2028.
+
 ## Installation
 
 ```bash
-composer require longitude-one/spatial-transformer
+composer config repositories.spatial-transformer vcs https://github.com/longitude-one/spatial-transformer
+composer require longitude-one/spatial-transformer:dev-main
 ```
 
 ## Usage
